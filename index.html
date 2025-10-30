@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모던 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header: Logo & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Do it!</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>안녕하세요!<br>저는 김재용입니다.</h1>
+            <p>창의적인 웹 개발자 포트폴리오에 오신 걸 환영합니다!</p>
+        </div>
+    </section>
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2>Projects</h2>
+        <div class="card-list">
+            <!-- project-card 1 -->
+            <div class="project-card">
+                <h3>Project One</h3>
+                <p>설명 예시. 기술스택, 주요 기능 등을 나타냅니다.</p>
+            </div>
+            <!-- project-card 2 -->
+            <div class="project-card">
+                <h3>Project Two</h3>
+                <p>설명 예시. 기술스택, 주요 기능 등을 나타냅니다.</p>
+            </div>
+            <!-- project-card 3 -->
+            <div class="project-card">
+                <h3>Project Three</h3>
+                <p>설명 예시. 기술스택, 주요 기능 등을 나타냅니다.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact</h2>
+        <form class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <div class="form-message" style="display:none;"></div>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>
